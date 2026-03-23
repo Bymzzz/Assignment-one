@@ -28,6 +28,7 @@ class Assignment1:
         # Create Machine and Printer threads
         # Write code here
 
+
         # Start all the threads
         # Write code here
 
