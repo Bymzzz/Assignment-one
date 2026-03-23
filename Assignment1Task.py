@@ -38,7 +38,6 @@ class Assignment1:
         for p in self.pThreads:
             p.start()
 
-
         # Let the simulation run for some time
         time.sleep(self.SIMULATION_TIME)
 
@@ -47,7 +46,11 @@ class Assignment1:
 
         # Wait until all printer threads finish by joining them
         # Write code here
-
+        for m in self.mThreads:
+            m.join()
+        for p in self.pThreads:
+            p.join()
+        print("\n===  simulation ended ===")
     # Printer class
     class printerThread(threading.Thread):
         def __init__(self, printerID, outer):
